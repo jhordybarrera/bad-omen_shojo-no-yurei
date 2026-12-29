@@ -1,0 +1,1 @@
+# Transcripción canción: Bad Omen de Shojo no Yurei
